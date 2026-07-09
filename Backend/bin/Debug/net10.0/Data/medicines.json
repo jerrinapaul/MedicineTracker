@@ -1,0 +1,57 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Paracetamol 500mg",
+    "Notes": "Pain Relief",
+    "ExpiryDate": "2026-08-10T00:00:00",
+    "Quantity": 20,
+    "Price": 25.50,
+    "Brand": "Dolo"
+  },
+  {
+    "Id": 2,
+    "FullName": "Crocin 650",
+    "Notes": "Fever",
+    "ExpiryDate": "2026-07-20T00:00:00",
+    "Quantity": 5,
+    "Price": 30.00,
+    "Brand": "GSK"
+  },
+  {
+    "Id": 3,
+    "FullName": "Amoxicillin 500mg",
+    "Notes": "Antibiotic",
+    "ExpiryDate": "2026-12-31T00:00:00",
+    "Quantity": 15,
+    "Price": 120.50,
+    "Brand": "Cipla"
+  },
+  {
+    "Id": 4,
+    "FullName": "Vitamin C 500mg",
+    "Notes": "Immune support",
+    "ExpiryDate": "2027-06-10T00:00:00",
+    "Quantity": 50,
+    "Price": 180,
+    "Brand": "HealthAid"
+  },
+  {
+    "Id": 5,
+    "FullName": "Cough Syrup",
+    "Notes": "Relieves cough",
+    "ExpiryDate": "2026-07-20T00:00:00",
+    "Quantity": 25,
+    "Price": 95,
+    "Brand": "Benadryl"
+   },
+  {
+    "Id": 6,
+    "FullName": "Vitamin D3",
+    "Notes": "Bone health",
+    "ExpiryDate": "2027-12-31T00:00:00",
+    "Quantity": 5,
+    "Price": 120,
+    "Brand": "Sun Pharma"
+  }
+  
+]
